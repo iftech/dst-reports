@@ -7,6 +7,7 @@ Regression reports from the Distributed Systems Testing team.
 | version | report |
 |---|---|
 | v2.5.0 | [v2.5.0](nim-libp2p-regression/v2.5.0/v2.5.0.md) |
+| v2.5.2 | [v2.5.2](nim-libp2p-regression/v2.5.2/v2.5.2.md) |
 
 ## logos-delivery
 
